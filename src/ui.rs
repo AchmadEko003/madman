@@ -685,8 +685,7 @@ fn draw_form_hint(f: &mut Frame, app: &App, area: Rect) {
             "Limits CPU time as a percentage.\n\n\
              100% = one full core.\n\
              Values above 100% span multiple cores.\n\n\
-             \u{1f5a5}  This server has {} logical CPU core{}.\n\
-             Max usable quota: {}% (all cores).\n\n\
+             This server: {} core{}, max {}%.\n\n\
              Leave empty for no limit.\n\n\
              Examples:\n\
               50%   — half a core\n\
